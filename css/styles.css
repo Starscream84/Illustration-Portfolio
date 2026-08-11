@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: var(--shade-1);
+    background-color: var(--shade-11);
     color: var(--shade-9);
     font-family: var(--font-1);
     font-weight: 300;
@@ -35,6 +35,7 @@ body {
 }
 
 .works,
+.process,
 .contact {
     display: flex;
     flex-direction: column;
@@ -92,7 +93,7 @@ body {
     flex-direction: column;
     justify-content: flex-start;
     padding: 30px 40px;
-    background-image: url('../assets/images/studio.jpg');
+    background-image: url("../assets/images/studio.webp");
     background-size: cover;
     background-position: 80%;
     border-radius: 10px;
@@ -109,7 +110,7 @@ body {
     }
 
     &::after {
-        content: '';
+        content: "";
         position: absolute;
         top: 0;
         left: 0;
@@ -129,27 +130,26 @@ body {
 
     .subtitle {
         font-size: 50px;
-        line-height: 1.2;  
+        line-height: 1.2;
         color: var(--shade-3);
         margin-left: clamp(20px, 5vw, 80px);
     }
 
     .button {
-    color: var(--shade-1);
-    border: 1px solid var(--shade-4);
-    cursor: pointer;
-    border-radius: 100px;
-    font-weight: 500;
-    padding: 14px 20px;
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    transition: all 0.3s ease;
-    text-decoration: none;
-    width: fit-content;
-    align-self: center;
-    margin-top: 50px;
-
+        color: var(--shade-1);
+        border: 1px solid var(--shade-4);
+        cursor: pointer;
+        border-radius: 100px;
+        font-weight: 500;
+        padding: 14px 20px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        width: fit-content;
+        align-self: center;
+        margin-top: 50px;
 
         &:hover {
             color: var(--primary-color);
@@ -176,9 +176,9 @@ body {
             }
 
             &:hover {
-            color: var(--primary-color);
+                color: var(--primary-color);
             }
-        }       
+        }
     }
 
     @media screen and (max-width: 992px) {
@@ -192,11 +192,11 @@ body {
 
 .works {
     .title {
-        color: var(--shade-9);
+        color: var(--shade-8);
         font-family: var(--font-1);
         font-size: 22px;
         font-weight: 700;
-        }
+    }
 
     .grid {
         display: grid;
@@ -215,7 +215,7 @@ body {
                 grid-template-columns: repeat(2, 1fr);
             }
         }
-        
+
         .thumb {
             width: 100%;
             display: inline-block;
@@ -232,9 +232,44 @@ body {
             }
 
             &:hover {
-            filter: none;
-            cursor: pointer;
-            transform: scale(100%);
+                filter: none;
+                cursor: pointer;
+                transform: scale(100%);
+            }
+        }
+    }
+}
+
+.process {
+    .title {
+        color: var(--shade-8);
+        font-family: var(--font-1);
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin: 10px;
+
+        @media screen and (max-width: 768px) {
+            & {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .thumb {
+            width: 100%;
+            display: inline-block;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 10px;
+
+            img {
+                width: 100%;
+                vertical-align: top;
             }
         }
     }
@@ -246,7 +281,7 @@ body {
     align-items: center;
 
     .title {
-        color: var(--shade-9);
+        color: var(--shade-8);
         font-family: var(--font-1);
         font-size: 22px;
         font-weight: 700;
@@ -282,7 +317,6 @@ body {
                     }
                 }
             }
-            
         }
 
         .col-2 {
@@ -297,7 +331,7 @@ body {
 
                 br {
                     margin-bottom: 20px;
-                }               
+                }
             }
 
             ul {
@@ -312,15 +346,15 @@ body {
                 }
 
                 li::before {
-                    content: '-';
+                    content: "-";
                     position: absolute;
                     left: 0;
                     color: var(--shade-8);
                 }
             }
-        }    
-    }  
-    
+        }
+    }
+
     @media screen and (max-width: 576px) {
         & {
             .grid {
@@ -333,7 +367,7 @@ body {
 
                         .photo {
                             &:nth-child(1) {
-                                width: 60%
+                                width: 60%;
                             }
 
                             &:nth-child(2) {
@@ -506,7 +540,7 @@ body {
             grid-template-columns: 1fr;
             justify-items: center;
             text-align: center;
-            
+
             .links,
             .email,
             .copyright {
